@@ -1,0 +1,11 @@
+{
+	"name": "Ubuntu",
+	"image": "mcr.microsoft.com/devcontainers/base:noble",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"databricks.databricks"
+			]
+		}
+	}
+}
